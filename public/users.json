@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "name": "Aarav Sharma",
+    "email": "aarav@gmail.com",
+    "phone": "9876543210"
+  },
+  {
+    "id": 2,
+    "name": "Priya Reddy",
+    "email": "priya@gmail.com",
+    "phone": "9876500000"
+  },
+  {
+    "id": 3,
+    "name": "Rahul Kumar",
+    "email": "rahul@gmail.com",
+    "phone": "9876511111"
+  },
+  {
+    "id": 4,
+    "name": "Sneha Patel",
+    "email": "sneha@gmail.com",
+    "phone": "9876522222"
+  },
+  {
+    "id": 5,
+    "name": "Vikram Singh",
+    "email": "vikram@gmail.com",
+    "phone": "9876533333"
+  },
+  {
+    "id": 6,
+    "name": "Ananya Das",
+    "email": "ananya@gmail.com",
+    "phone": "9876544444"
+  }
+]
